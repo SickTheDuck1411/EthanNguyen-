@@ -14,3 +14,4 @@ An action-packed 2D Bullet Hell game developed in C# using the SplashKit SDK.
 
 ## How to Run
 1. Install [SplashKit SDK](https://splashkit.io/).
+2. git clone https://github.com/SickTheDuck1411/BulletHell-game.git
