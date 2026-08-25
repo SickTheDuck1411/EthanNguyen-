@@ -1,0 +1,33 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <RootNamespace>Bullet_Hell</RootNamespace>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Reference Include="SplashKitNET">
+      <HintPath>/Users/nguyentuyen/.splashkit/lib/macos/SplashKitNET.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  
+    <ItemGroup>
+    <None Update="Resources\images\sakuya.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+  </ItemGroup>
+
+  <PropertyGroup Condition=" '$(RunConfiguration)' == 'Default' ">
+    <StartAction>Project</StartAction>
+    <StartWorkingDirectory>.</StartWorkingDirectory>
+    <ExternalConsole>true</ExternalConsole>
+    <EnvironmentVariables>
+      <Variable name="DYLD_LIBRARY_PATH" value="/Users/nguyentuyen/.splashkit/lib/macos" />
+    </EnvironmentVariables>
+
+  </PropertyGroup>
+
+</Project>
